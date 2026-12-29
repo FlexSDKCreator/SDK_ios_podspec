@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "FlextudioSDK"
-  spec.version      = "1.0.28"
+  spec.version      = "1.0.29"
   spec.summary      = "FlextudioSDK is a Framework created for Flextudio native app."
 
   # This description is used to generate tags and improve search results.
